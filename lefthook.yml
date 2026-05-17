@@ -1,7 +1,8 @@
 pre-commit:
   commands:
     lint:
-      run: bunx biome check --staged
+      glob: "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc}"
+      run: bunx biome check --no-errors-on-unmatched {staged_files}
 
 pre-push:
   commands:

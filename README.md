@@ -2,7 +2,7 @@
 
 A daily Tech & AI digest pipeline. Aggregates articles, videos, podcasts, and books from configured sources, scores them with an LLM, and surfaces the most relevant content in a web app.
 
-See [REQUIREMENTS.md](./REQUIREMENTS.md) and [STACK.md](./STACK.md) for detailed specs, and [PHASES.md](./PHASES.md) for the implementation roadmap.
+See [REQUIREMENTS.md](./REQUIREMENTS.md) and [STACK.md](./STACK.md) for detailed specs.
 
 ## Quickstart
 
