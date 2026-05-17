@@ -1,0 +1,13 @@
+{
+  "name": "@news-flow/web",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src/"
+  },
+  "dependencies": {
+    "@news-flow/shared": "workspace:*"
+  }
+}

@@ -1,0 +1,22 @@
+node_modules/
+dist/
+
+# Cloudflare
+.wrangler/
+.alchemy/
+
+# Drizzle generated SQL (commit, but ignore local state)
+drizzle/.drizzle/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Local agent artifacts and personal docs (not for repo)
+.claude/
+docs/
+
+# OS
+.DS_Store
+Thumbs.db

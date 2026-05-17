@@ -1,0 +1,20 @@
+{
+  "name": "news-flow",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "typecheck": "bun run --filter '*' typecheck",
+    "lint": "biome check .",
+    "format": "biome format . --write",
+    "test": "bun run --filter '*' test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@types/bun": "^1.0.0",
+    "lefthook": "^1.10.0",
+    "typescript": "^5.8.0"
+  },
+  "packageManager": "bun@1.2.2",
+  "trustedDependencies": ["@biomejs/biome"]
+}

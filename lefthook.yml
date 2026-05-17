@@ -1,0 +1,9 @@
+pre-commit:
+  commands:
+    lint:
+      run: bunx biome check --staged
+
+pre-push:
+  commands:
+    typecheck:
+      run: bun run typecheck

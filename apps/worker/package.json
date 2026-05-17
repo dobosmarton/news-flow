@@ -1,0 +1,18 @@
+{
+  "name": "@news-flow/worker",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src/",
+    "test:workers": "vitest run --project workers"
+  },
+  "dependencies": {
+    "@news-flow/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0"
+  }
+}
